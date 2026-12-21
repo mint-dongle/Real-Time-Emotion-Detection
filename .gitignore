@@ -1,0 +1,23 @@
+# Secrets — never commit API keys or credentials
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local dataset and pickled training data (regenerable, large)
+Emotion/
+data/
+*.p
+*.pickle
+
+# Training checkpoints / logs
+checkpoints/
+*.log
+
+# Note: Emotion_detection_model_new.h5 is intentionally tracked — it is the
+# only trained artifact (about 4 MB) and the app needs it to run.
