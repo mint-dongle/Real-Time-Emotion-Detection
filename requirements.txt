@@ -1,0 +1,7 @@
+# Inference (emotion_detection.py).
+# TensorFlow/Keras versions are sensitive: the saved model is a legacy
+# Keras .h5 file trained with a Keras 3-era TensorFlow on Python 3.11/3.12.
+# If loading fails on a newer TensorFlow, pin tensorflow==2.18.0 exactly.
+tensorflow>=2.16,<2.20
+opencv-python>=4.8,<5.0
+numpy>=1.26,<2.1
